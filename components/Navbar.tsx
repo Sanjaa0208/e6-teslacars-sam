@@ -16,14 +16,28 @@ export default function Navbar({ items }: { items: NavItem[] }) {
         T E S L A
       </Link>
 
-      <button
-        type="button"
-        aria-label="Цэс"
-        onClick={() => setOpen((o) => !o)}
-        className="hidden cursor-pointer rounded-md border border-line px-3 py-1.5 text-[14px] text-ink max-[820px]:block"
-      >
-        Цэс
-      </button>
+      <div className="flex items-center gap-2">
+        <Link
+          href="/styleguide"
+          onClick={() => setOpen(false)}
+          aria-current={pathname === "/styleguide" ? "page" : undefined}
+          className={`rounded-md border px-4 py-1.5 text-[14px] max-[820px]:px-3 font-medium no-underline transition-colors duration-200 ease-[ease] ${
+            pathname === "/styleguide"
+              ? "border-ink bg-ink text-surface"
+              : "border-line text-ink hover:bg-hover"
+          }`}
+        >
+          Styleguide
+        </Link>
+        <button
+          type="button"
+          aria-label="Цэс"
+          onClick={() => setOpen((o) => !o)}
+          className="hidden cursor-pointer rounded-md border border-line px-3 py-1.5 text-[14px] text-ink max-[820px]:block"
+        >
+          Цэс
+        </button>
+      </div>
 
       <nav
         className={`absolute left-1/2 -translate-x-1/2 max-[820px]:inset-x-0 max-[820px]:top-nav max-[820px]:translate-x-0 max-[820px]:border-b max-[820px]:border-line max-[820px]:bg-surface ${
@@ -38,7 +52,7 @@ export default function Navbar({ items }: { items: NavItem[] }) {
                 <Link
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className={`block rounded-md px-4 py-2 text-[14px] font-medium no-underline transition-colors duration-200 ease-[ease] max-[820px]:py-3 ${
+                  className={`block rounded-md px-4 py-2 text-[14px] font-medium whitespace-nowrap no-underline transition-colors duration-200 ease-[ease] max-[820px]:py-3 ${
                     active ? "bg-ink text-surface" : "text-muted hover:bg-hover hover:text-ink"
                   }`}
                 >
