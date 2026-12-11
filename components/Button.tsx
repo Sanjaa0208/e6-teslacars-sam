@@ -6,7 +6,7 @@ type ButtonProps = {
 
 const variants = {
   primary: "bg-brand-blue text-white",
-  ghost: "bg-ghost text-ink",
+  ghost: "bg-ghost text-on-ghost",
 };
 
 export default function Button({ href, variant = "primary", children }: ButtonProps) {

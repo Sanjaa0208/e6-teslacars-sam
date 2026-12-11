@@ -39,7 +39,7 @@ export default function Navbar({ items }: { items: NavItem[] }) {
                   href={item.href}
                   onClick={() => setOpen(false)}
                   className={`block rounded-md px-4 py-2 text-[14px] font-medium no-underline transition-colors duration-200 ease-[ease] max-[820px]:py-3 ${
-                    active ? "bg-ink text-white" : "text-muted hover:bg-black/6 hover:text-ink"
+                    active ? "bg-ink text-surface" : "text-muted hover:bg-hover hover:text-ink"
                   }`}
                 >
                   {item.label}

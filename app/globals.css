@@ -1,16 +1,27 @@
 @import "tailwindcss";
 
-/* Brand tokens: use as bg-surface, text-ink, border-line, bg-brand-blue, pt-nav, animate-fade ... */
-@theme {
+/* Brand tokens: use as bg-surface, text-ink, border-line, bg-brand-blue, pt-nav, animate-fade ...
+   `static` keeps every token as a CSS variable so /styleguide can read and preview them. */
+@theme static {
+  /* Semantic: these change with [data-theme] */
   --color-surface: #ffffff;
   --color-panel: #f4f4f4;
   --color-line: #e2e2e2;
   --color-ink: #171a20;
   --color-muted: #5c5e62;
   --color-placeholder: #e5e5e5;
+  --color-hover: rgb(0 0 0 / 0.06);
+
+  /* Brand: fixed */
   --color-brand-red: #e31937;
   --color-brand-blue: #3e6ae1;
   --color-ghost: rgb(244 244 244 / 0.9);
+  --color-on-ghost: #171a20;
+
+  /* Text on photos: fixed */
+  --color-on-photo: #ffffff;
+  --color-on-photo-soft: #e4e4e4;
+  --color-on-photo-muted: #d0d0d0;
 
   --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
 
@@ -23,6 +34,28 @@
   }
 }
 
+/* Light palette, repeated so a light block can sit inside a dark one (/styleguide). */
+[data-theme="light"] {
+  --color-surface: #ffffff;
+  --color-panel: #f4f4f4;
+  --color-line: #e2e2e2;
+  --color-ink: #171a20;
+  --color-muted: #5c5e62;
+  --color-placeholder: #e5e5e5;
+  --color-hover: rgb(0 0 0 / 0.06);
+}
+
+/* Dark palette (the site's first version). Used by the /styleguide preview toggle. */
+[data-theme="dark"] {
+  --color-surface: #0b0b0c;
+  --color-panel: #151517;
+  --color-line: #2a2a2e;
+  --color-ink: #f2f2f2;
+  --color-muted: #a3a3a8;
+  --color-placeholder: #222222;
+  --color-hover: #1f1f22;
+}
+
 /* Image overlay gradients */
 @utility bg-hero-fade {
   background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.8) 100%);
@@ -32,4 +65,21 @@
 }
 @utility bg-fade-up-strong {
   background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.9), transparent);
+}
+
+/* Keyboard focus ring */
+@layer base {
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+/* Calm motion: stop animations for people who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

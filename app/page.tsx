@@ -14,7 +14,7 @@ export default function Home() {
           <Link
             key={p.slug}
             href={`/products/${p.slug}`}
-            className="group relative aspect-[3/4] cursor-pointer overflow-hidden rounded-xl border border-line text-white no-underline"
+            className="group relative aspect-[3/4] cursor-pointer overflow-hidden rounded-xl border border-line text-on-photo no-underline"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -24,7 +24,7 @@ export default function Home() {
             />
             <div className="bg-fade-up-strong absolute inset-x-0 bottom-0 px-[18px] py-[22px]">
               <strong className="block text-[22px] font-bold">{p.name}</strong>
-              <span className="text-[13px] text-[#cfcfcf]">{p.tileSubtitle}</span>
+              <span className="text-[13px] text-on-photo-muted">{p.tileSubtitle}</span>
             </div>
           </Link>
         ))}

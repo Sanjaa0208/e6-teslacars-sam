@@ -12,6 +12,9 @@ export default function Footer() {
           <p className="mt-3 max-w-[320px] text-[14px] text-muted">
             Tesla-гийн таван загварын танилцуулгыг нэг дор цуглуулсан сургалтын төсөл.
           </p>
+          <Link href="/styleguide" className="mt-3 inline-block text-[14px] text-muted underline hover:text-ink">
+            Styleguide
+          </Link>
         </div>
 
         <div>
