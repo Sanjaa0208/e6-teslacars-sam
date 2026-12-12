@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CalEmbed from "@/components/CalEmbed";
 import { products } from "@/data/products";
 import "./globals.css";
 
@@ -17,6 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Navbar items={navItems} />
         <main className="pt-nav">{children}</main>
         <Footer />
+        <CalEmbed />
       </body>
     </html>
   );

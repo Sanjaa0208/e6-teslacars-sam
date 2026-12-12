@@ -1,4 +1,5 @@
 import Button from "@/components/Button";
+import TestDriveButton from "@/components/TestDriveButton";
 import Stats from "@/components/Stats";
 import type { Product } from "@/data/products";
 
@@ -21,7 +22,11 @@ export default function ProductHero({ product, className = "min-h-[calc(100vh-va
       <div>
         <Stats stats={product.stats} className="mb-7 justify-center" />
         <div className="flex flex-wrap justify-center gap-3.5">
-          <Button href={product.primary.href}>{product.primary.label}</Button>
+          {product.primary.testDrive ? (
+            <TestDriveButton model={product.name}>{product.primary.label}</TestDriveButton>
+          ) : (
+            <Button href={product.primary.href}>{product.primary.label}</Button>
+          )}
           <Button href={product.secondary.href} variant="ghost">
             {product.secondary.label}
           </Button>
