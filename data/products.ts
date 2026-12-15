@@ -2,7 +2,7 @@
 // Model and trim names (Model 3, Premium, Cyberbeast...) stay in English. Text and images are property of Tesla, Inc.
 
 export type Stat = { value: string; label: string };
-export type Link = { label: string; href: string };
+export type Link = { label: string; href: string; /** Open the Cal.com test-drive booking popup instead of following href. */ testDrive?: boolean };
 export type Card = { image: string; title: string; text: string };
 export type Wide = { image: string; title: string; text: string };
 
@@ -42,7 +42,7 @@ export const products: Product[] = [
       { value: "2.9 сек", label: "0-60 mph хурдлалт (Performance)" },
       { value: "163 mph", label: "Дээд хурд (Performance)" },
     ],
-    primary: { label: "Захиалах", href: "https://www.tesla.com/model3/design" },
+    primary: { label: "Test Drive", href: "https://cal.com/sanjaajav-molomjav-qnmoux/test-drive-30-min", testDrive: true },
     secondary: { label: "Загваруудыг харьцуулах", href: "https://www.tesla.com/compare" },
     sections: [
       {
@@ -96,7 +96,7 @@ export const products: Product[] = [
       { value: "5 од", label: "Аюулгүй байдлын үнэлгээ" },
       { value: "7 хүртэл", label: "Суудал" },
     ],
-    primary: { label: "Захиалах", href: "https://www.tesla.com/modely/design" },
+    primary: { label: "Test Drive", href: "https://cal.com/sanjaajav-molomjav-qnmoux/test-drive-30-min", testDrive: true },
     secondary: { label: "Загваруудыг харьцуулах", href: "https://www.tesla.com/compare" },
     sections: [
       {
@@ -155,7 +155,7 @@ export const products: Product[] = [
       { value: "325 миль", label: "Явах зай (EPA тооцоо)" },
       { value: "6'x4'", label: "Ачааны тэвш" },
     ],
-    primary: { label: "Захиалах", href: "https://www.tesla.com/cybertruck/design" },
+    primary: { label: "Test Drive", href: "https://cal.com/sanjaajav-molomjav-qnmoux/test-drive-30-min", testDrive: true },
     secondary: { label: "Загваруудыг харьцуулах", href: "https://www.tesla.com/compare" },
     sections: [
       {
@@ -213,7 +213,7 @@ export const products: Product[] = [
       { value: "Идэвхтэй", label: "Аэродинамик" },
       { value: "Хүйтэн хийн", label: "Түлхэгчүүд" },
     ],
-    primary: { label: "Урьдчилан захиалах", href: "https://www.tesla.com/roadster/reserve" },
+    primary: { label: "Test Drive", href: "https://cal.com/sanjaajav-molomjav-qnmoux/test-drive-30-min", testDrive: true },
     secondary: { label: "Мэдээлэл авах", href: "https://www.tesla.com/updates" },
     sections: [
       {
