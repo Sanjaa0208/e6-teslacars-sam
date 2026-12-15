@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3f6b1c2e-8a41-4d7e-9c55-1a2b3c4d5e01",
+    "slug": "model3",
+    "title": "Model 3 S",
+    "subtitle": "Спорт седан",
+    "imageUrl": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Model-3-Premium-Hero-Desktop-LHD-US.jpg",
+    "position": 0,
+    "isVisible": true,
+    "updatedAt": "2026-12-11T04:44:58.132Z"
+  },
+  {
+    "id": "3f6b1c2e-8a41-4d7e-9c55-1a2b3c4d5e02",
+    "slug": "modely",
+    "title": "Model Y",
+    "subtitle": "Дунд оврын цахилгаан SUV",
+    "imageUrl": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Model-Y-Premium-Hero-Desktop-NA.jpg",
+    "position": 1,
+    "isVisible": true,
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "3f6b1c2e-8a41-4d7e-9c55-1a2b3c4d5e03",
+    "slug": "cybertruck",
+    "title": "Cybertruck",
+    "subtitle": "Пикап машиныг шинээр тодорхойлогч",
+    "imageUrl": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Cybertruck-Hero-Desktop-NA-SA-APAC.png",
+    "position": 2,
+    "isVisible": true,
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "3f6b1c2e-8a41-4d7e-9c55-1a2b3c4d5e04",
+    "slug": "roadster",
+    "title": "Roadster",
+    "subtitle": "Жинхэнэ нисгэгчийн машин",
+    "imageUrl": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Roadster-01-Hero-Desktop.jpg",
+    "position": 3,
+    "isVisible": true,
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "3f6b1c2e-8a41-4d7e-9c55-1a2b3c4d5e05",
+    "slug": "robotaxi",
+    "title": "Robotaxi",
+    "subtitle": "Хүн бүрт бие даасан жолоодлого",
+    "imageUrl": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Robotaxi-End-Desktop-v2.jpg",
+    "position": 4,
+    "isVisible": true,
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  }
+]

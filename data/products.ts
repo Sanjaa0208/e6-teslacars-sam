@@ -21,8 +21,6 @@ export type Product = {
   name: string;
   tagline: string;
   heroImage: string;
-  tileImage: string;
-  tileSubtitle: string;
   stats: Stat[];
   primary: Link;
   secondary: Link;
@@ -39,8 +37,6 @@ export const products: Product[] = [
     name: "Model 3",
     tagline: "Спорт седан — $36,990-аас эхэлнэ",
     heroImage: img("Model-3-Premium-Hero-Desktop-LHD-US.jpg"),
-    tileImage: img("Model-3-Premium-Hero-Desktop-LHD-US.jpg"),
-    tileSubtitle: "Спорт седан",
     stats: [
       { value: "363 миль", label: "Хүртэлх явах зай (EPA тооцоо)" },
       { value: "2.9 сек", label: "0-60 mph хурдлалт (Performance)" },
@@ -95,8 +91,6 @@ export const products: Product[] = [
     name: "Model Y",
     tagline: "Дунд оврын цахилгаан SUV",
     heroImage: img("Model-Y-Premium-Hero-Desktop-NA.jpg"),
-    tileImage: img("Model-Y-Premium-Hero-Desktop-NA.jpg"),
-    tileSubtitle: "Дунд оврын цахилгаан SUV",
     stats: [
       { value: "355 миль", label: "Хүртэлх явах зай (EPA тооцоо)" },
       { value: "5 од", label: "Аюулгүй байдлын үнэлгээ" },
@@ -156,8 +150,6 @@ export const products: Product[] = [
     name: "Cybertruck",
     tagline: "Пикап машиныг шинээр тодорхойлогч",
     heroImage: img("Cybertruck-Hero-Desktop-NA-SA-APAC.png"),
-    tileImage: img("Cybertruck-Hero-Desktop-NA-SA-APAC.png"),
-    tileSubtitle: "Пикап машиныг шинээр тодорхойлогч",
     stats: [
       { value: "5 од", label: "Аюулгүй байдлын үнэлгээ" },
       { value: "325 миль", label: "Явах зай (EPA тооцоо)" },
@@ -216,8 +208,6 @@ export const products: Product[] = [
     name: "Roadster",
     tagline: "Жинхэнэ нисгэгчийн машин",
     heroImage: img("Roadster-01-Hero-Desktop.jpg"),
-    tileImage: img("Roadster-01-Hero-Desktop.jpg"),
-    tileSubtitle: "Жинхэнэ нисгэгчийн машин",
     stats: [
       { value: "< 1 сек", label: "0-60 mph хурдлалт (Thrust)" },
       { value: "Идэвхтэй", label: "Аэродинамик" },
@@ -273,8 +263,6 @@ export const products: Product[] = [
     name: "Robotaxi",
     tagline: "Хүн бүрт бие даасан жолоодлого",
     heroImage: img("Robotaxi-End-Desktop-v2.jpg"),
-    tileImage: img("Robotaxi-End-Desktop-v2.jpg"),
-    tileSubtitle: "Хүн бүрт бие даасан жолоодлого",
     stats: [
       { value: "12,083,965", label: "Жолоочгүй туулсан миль" },
       { value: "8", label: "АНУ-ын хот" },

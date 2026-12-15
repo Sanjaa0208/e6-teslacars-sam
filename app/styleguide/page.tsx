@@ -347,7 +347,7 @@ export default function StyleguidePage() {
             <figcaption className="mt-2 font-mono text-[12px] text-muted">aspect-[16/10] · карт</figcaption>
           </figure>
           <figure>
-            <img src={cybertruck.tileImage} alt="" className="aspect-[3/4] w-full rounded-xl bg-placeholder object-cover" />
+            <img src={cybertruck.heroImage} alt="" className="aspect-[3/4] w-full rounded-xl bg-placeholder object-cover" />
             <figcaption className="mt-2 font-mono text-[12px] text-muted">aspect-[3/4] · нүүрний tile</figcaption>
           </figure>
         </div>
@@ -451,7 +451,7 @@ export default function StyleguidePage() {
             <Sub title="Tile hover" code="scale-105 · 500ms ease" />
             <div className="group relative aspect-[4/3] max-w-[280px] overflow-hidden rounded-xl border border-line">
               <img
-                src={cybertruck.tileImage}
+                src={cybertruck.heroImage}
                 alt=""
                 className="h-full w-full object-cover transition-transform duration-500 ease-[ease] group-hover:scale-105"
               />
